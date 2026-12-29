@@ -1,0 +1,4 @@
+interface:
+  display_name: "逐笔绘画延时"
+  short_description: "将照片、插画等静态图片分析成笔迹和色块，编排绘画过程并导出延时视频"
+  default_prompt: "用 $draw-timelapse 根据这张图编排逐笔绘画过程，保留原图细节，导出 MP4。"

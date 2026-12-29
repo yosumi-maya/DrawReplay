@@ -1,0 +1,7 @@
+.deps/
+build/
+dist/
+qa/
+*.zip
+aqtinstall.log
+*.user
